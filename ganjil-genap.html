@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html>
+<head>
+<style>
+    body {
+        background-color: #f0f8ff;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        height: 100vh;
+        margin: 0;
+        font-family: Arial, sans-serif;
+    }
+
+    .container {
+        text-align: center;
+        background: white;
+        padding: 30px;
+        border-radius: 10px;
+        box-shadow: 0 0 10px rgba(0,0,0,0.1);
+    }
+
+    button {
+        padding: 10px 20px;
+        margin-top: 10px;
+        font-size: 16px;
+        background-color: #4CAF50;
+        color: white;
+        border: none;
+        border-radius: 5px;
+        cursor: pointer;
+    }
+
+    button:hover {
+        background-color: #45a049;
+    }
+
+    input {
+        padding: 8px;
+        font-size: 16px;
+        margin-top: 10px;
+    }
+</style>
+</head>
+
+<body>
+
+<div class="container">
+    <h1>Welcome to program ganjil-genap</h1>
+
+    <input id="numb" type="text"><br>
+
+    <button type="button" onclick="myFunction()">Submit</button>
+
+    <p id="demo"></p>
+</div>
+
+<script>
+function myFunction() {
+	var id, text;
+	
+	x = document.getElementById("numb").value;
+
+	if (x % 2 === 0) {
+		text = `${x} adalah bilangan genap`;
+	} else {
+		text = `${x} Adalah bilangan ganjil`;
+
+	}
+	document.getElementById("demo").innerHTML = text;
+}
+</script>
+
+</body>
+</html>
